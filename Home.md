@@ -6,4 +6,4 @@ Although there are functions in LaTeX3, the evaluation of them is from outside t
 
 LaTeX3 编程框架对高级用户来说是个很强大的工具，但对普通用户来说却过于复杂。这个宏包将给 LaTeX3 编程框架提供易用的 LaTeX2 函数式接口。
 
-虽然 LaTeX3 中已使用了函数这个名称，但它的函数执行过程是由外而内的。而在这个宏包里，大部分的函数执行都是由内而外的，这就和其他的编程语言比如 JavaScript 或 Lua 是一致的。由这种特性，代码调试也变得容易得多。
+虽然 LaTeX3 中已使用了函数这个名称，但它的函数执行过程是由外而内的。而在这个宏包里，大部分的函数执行都是由内而外的，这就和其他的编程语言比如 `JavaScript` 或 `Lua` 是一致的。由这种特性，代码调试也变得容易得多。
