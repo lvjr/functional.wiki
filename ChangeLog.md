@@ -1,6 +1,15 @@
 # 2022-03-19: Version 2022B
   - separate modules `Prg` and `Use`
   - update modules `Bool`, `Tl`, `Int`
+    - rename `\BoolLog` as `\BoolVarLog`
+    - rename `\BoolShow` as `\BoolVarShow`
+    - rename `\BoolIf` as `\BoolVarIf`
+    - rename `\TlLog` as `\TlVarLog`
+    - rename `\TlShow` as `\TlVarShow`
+    - rename `\TlIfEmpty` as `\TlVarIfEmpty`
+    - rename `\TlIfEq` as `\TlVarIfEq`
+    - rename `\IntLog` as `\IntVarLog`
+    - rename `\IntShow` as `\IntVarShow`
   - add modules `Str`, `Fp`, `Dim`, `Clist`
   - avoid naming conflict with `xstring` package
   - provide commands `\IgnoreSpacesOn` and `\IgnoreSpacesOff`
