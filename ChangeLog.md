@@ -1,3 +1,21 @@
+# 2022-04-01: Version 2022C
+  - update modules `Use`, `Bool`, `Tl`, `Int`
+    - rename `\ExpNot` as `\UnExpand`
+    - rename `\ExpValue` as `\OnlyValue`
+    - rename `\TlReplaceOnce` as `\TlVarReplaceOnce`
+    - rename `\TlReplaceAll` as `\TlVarReplaceAll`
+    - rename `\TlRemoveOnce` as `\TlVarRemoveOnce`
+    - rename `\TlRemoveAll` as `\TlVarRemoveAll`
+    - rename `\StrReplaceOnce` as `\StrVarReplaceOnce`
+    - rename `\StrReplaceAll` as `\StrVarReplaceAll`
+    - rename `\StrRemoveOnce` as `\StrVarRemoveOnce`
+    - rename `\StrRemoveAll` as `\StrVarRemoveAll`
+    - rename `\ClistRemoveDuplicates` as `\ClistVarRemoveDuplicates`
+    - rename `\ClistRemoveAll ` as `\ClistVarRemoveAll`
+    - rename `\ClistReverse` as `\ClistVarReverse`
+  - add modules `Seq`, `Prop`, `Quark`
+  - add command `\Local` for local assignments
+  - protect `\gResultTl` in calling tracing log function
 # 2022-03-19: Version 2022B
   - separate modules `Prg` and `Use`
   - update modules `Bool`, `Tl`, `Int`
