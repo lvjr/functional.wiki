@@ -1,5 +1,5 @@
 # 2022-04-01: Version 2022C
-  - update modules `Use`, `Bool`, `Tl`, `Int`
+  - update modules `Use`, `Tl`, `Str`, `Clist`
     - rename `\ExpNot` as `\UnExpand`
     - rename `\ExpValue` as `\OnlyValue`
     - rename `\TlReplaceOnce` as `\TlVarReplaceOnce`
