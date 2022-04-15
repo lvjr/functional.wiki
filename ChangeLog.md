@@ -1,3 +1,8 @@
+# 2022-04-15: Version 2022D
+  - update module `Bool`
+  - add module `Legacy`
+  - replace `\Result` with `\Return` and deprecate `\Result` command
+  - define `\FooIfBarT` and `\FooIfBarF` with `\PrgNewConditional`
 # 2022-04-01: Version 2022C
   - update modules `Use`, `Tl`, `Str`, `Clist`
     - rename `\ExpNot` as `\UnExpand`
