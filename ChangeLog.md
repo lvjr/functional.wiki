@@ -1,6 +1,6 @@
 # 2022-04-29: Version 2022E
   - add modules `Token`, `Text`, `File`
-  - provide public command `\fun_use_result:`
+  - provide public command `\FunUseResult`
 # 2022-04-15: Version 2022D
   - update module `Bool`
   - add module `Legacy`
