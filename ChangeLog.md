@@ -1,6 +1,7 @@
 # 2022-04-29: Version 2022E
-  - add modules `Token`, `Text`, `File`
-  - evaluate functions within `\IntEval` (#3)
+  - evaluate functions within `Bool`, `Int` and `Fp` expressions (#3)
+  - update modules `Bool`, `Int` and `Fp`
+  - add modules `Token`, `Text` and `File`
 # 2022-04-15: Version 2022D
   - update module `Bool`
   - add module `Legacy`
