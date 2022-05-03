@@ -1,4 +1,5 @@
 # 2022-05-13: Version 2022F
+  - add `\PrgSetEqFunction` for creating function aliases
   - add `\Print` function for printing contents to the input stream
   - add `\PrgRunOneArgCode`, `\PrgRunTwoArgCode`, `\PrgRunThreeArgCode`, `\PrgRunFourArgCode`
 # 2022-04-29: Version 2022E
