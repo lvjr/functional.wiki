@@ -1,5 +1,5 @@
 # 2022-05-13: Version 2022F
-  - add `\PrgPrint` and `\Print` for printing to input stream
+  - add `\Print` function for printing contents to the input stream
   - add `\PrgRunOneArgCode`, `\PrgRunTwoArgCode`, `\PrgRunThreeArgCode`, `\PrgRunFourArgCode`
 # 2022-04-29: Version 2022E
   - evaluate functions within `Bool`, `Int` and `Fp` expressions (#3)
