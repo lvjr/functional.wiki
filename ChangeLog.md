@@ -7,6 +7,7 @@
   - evaluate functions within `Bool`, `Int` and `Fp` expressions (#3)
   - update modules `Bool`, `Int` and `Fp`
   - add modules `Token`, `Text` and `File`
+  - add `\Do` function for evaluating a list of functions
 # 2022-04-15: Version 2022D
   - update module `Bool`
   - add module `Legacy`
