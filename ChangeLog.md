@@ -1,3 +1,4 @@
+# 2022-06-11: Version 2022G
 # 2022-05-14: Version 2022F
   - add module `Regex`
   - add `\PrgSetEqFunction` for creating function aliases
