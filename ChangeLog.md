@@ -1,4 +1,11 @@
-# 2022-06-11: Version 2022G
+# 2022-05-28: Version 2022G
+  - change naming scheme from UpperCamelCase to lowerCamelCase
+  - rename `\Return` as `\prgReturn`
+  - rename `\Print` as `\prgPrint`
+  - rename `\Do` as `\prgDo`
+  - rename `\Name` as `\expName`
+  - rename `\Value` as `\expValue`
+  - rename `\Expand` as `\expWhole`
 # 2022-05-14: Version 2022F
   - add module `Regex`
   - add `\PrgSetEqFunction` for creating function aliases
