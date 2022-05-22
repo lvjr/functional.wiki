@@ -1,5 +1,5 @@
 # 2022-05-28: Version 2022G
-  - change naming scheme from UpperCamelCase to lowerCamelCase
+  - change naming scheme from `UpperCamelCase` to `lowerCamelCase` (#9)
   - rename `\Return` as `\prgReturn`
   - rename `\Print` as `\prgPrint`
   - rename `\Do` as `\prgDo`
