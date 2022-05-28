@@ -1,3 +1,5 @@
+# 2022-06-18: Version 2022H
+  - add functions `\evalWhole` and `\evalNone` (#10)
 # 2022-05-22: Version 2022G
   - change naming scheme from `\UpperCamelCase` to `\lowerCamelCase` (#9)
   - rename `\Return` as `\prgReturn`
