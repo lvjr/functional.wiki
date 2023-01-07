@@ -1,3 +1,5 @@
+# 2023-01-07: Version 2023A
+  - remove `\UpperCamelCase` functions (#9)
 # 2022-06-18: Version 2022H
   - add functions `\evalWhole` and `\evalNone` (#10)
 # 2022-05-22: Version 2022G
