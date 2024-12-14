@@ -1,7 +1,7 @@
 # 2024-12-14: Version 2024B
 
-- add \colorFromSpec for xcolor package
-- fix check-declarations errors (#20)
+- add `\colorFromSpec` for `xcolor` package
+- fix `check-declarations` errors (#20)
 
 # 2024-02-16: Version 2024A
 
