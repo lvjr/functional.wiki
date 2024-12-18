@@ -1,3 +1,8 @@
+# 2024-12-18: Version 2024C
+
+- rename `\colorFromSpec` as `\funColor`
+- go around `l3debug` limitations (#20)
+
 # 2024-12-14: Version 2024B
 
 - add `\colorFromSpec` for `xcolor` package
